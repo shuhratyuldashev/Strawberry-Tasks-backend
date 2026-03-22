@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtualenv
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Static & Media
+/staticfiles/
+/static/
+/media/
+
+# Migrations (опционально, если не коммитишь)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# Collected static
+staticfiles/
+
+# Gunicorn / Uvicorn
+gunicorn.pid
+gunicorn.log
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Coverage / Tests
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Node (если есть frontend внутри)
+node_modules/
+dist/
+build/
+
+# Docker
+*.env.docker
+docker-compose.override.yml
+
+# Logs
+logs/
+*.log

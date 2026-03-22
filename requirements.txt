@@ -1,0 +1,13 @@
+gunicorn
+django>=6.0
+psycopg2-binary
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+psycopg2-binary
+python-dotenv
+PyJWT
+pytz
+sqlparse
+asgiref
+whitenoise  
